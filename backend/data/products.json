@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Canceling Headphones",
+    "description": "Premium over-ear headphones with active noise cancellation, 30-hour battery life, and high-fidelity audio.",
+    "price": 299.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "category": "Electronics"
+  },
+  {
+    "id": 2,
+    "name": "Minimalist Smartwatch",
+    "description": "Sleek smartwatch with fitness tracking, heart rate monitor, and customizable watch faces.",
+    "price": 149.50,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "category": "Wearables"
+  },
+  {
+    "id": 3,
+    "name": "Mechanical Gaming Keyboard",
+    "description": "RGB backlit mechanical keyboard with tactile switches for responsive gaming and typing.",
+    "price": 129.00,
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=800&q=80",
+    "category": "Gaming"
+  },
+  {
+    "id": 4,
+    "name": "Ergonomic Office Chair",
+    "description": "Adjustable office chair with lumbar support and breathable mesh back for all-day comfort.",
+    "price": 249.00,
+    "image": "https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?w=800&q=80",
+    "category": "Furniture"
+  },
+  {
+    "id": 5,
+    "name": "Professional DSLR Camera",
+    "description": "High-resolution full-frame camera perfect for landscape and portrait photography.",
+    "price": 1899.99,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
+    "category": "Photography"
+  },
+  {
+    "id": 6,
+    "name": "Portable Bluetooth Speaker",
+    "description": "Waterproof portable speaker with 360-degree sound and deep bass.",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&q=80",
+    "category": "Audio"
+  },
+  {
+    "id": 7,
+    "name": "Ceramic Coffee Mug",
+    "description": "Handcrafted minimalist ceramic mug for your morning brew.",
+    "price": 24.50,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&q=80",
+    "category": "Home"
+  },
+  {
+    "id": 8,
+    "name": "Yoga Mat",
+    "description": "Eco-friendly, non-slip yoga mat with carrying strap.",
+    "price": 45.00,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&q=80",
+    "category": "Fitness"
+  }
+]

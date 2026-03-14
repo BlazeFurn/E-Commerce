@@ -1,0 +1,17 @@
+{
+  "id": 1,
+  "name": "Alex Doe",
+  "email": "alex.doe@example.com",
+  "address": "123 E-Commerce St, Tech City",
+  "cart": [],
+  "wishlist": [
+    {
+      "id": 2,
+      "name": "Minimalist Smartwatch",
+      "description": "Sleek smartwatch with fitness tracking, heart rate monitor, and customizable watch faces.",
+      "price": 149.5,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+      "category": "Wearables"
+    }
+  ]
+}
