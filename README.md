@@ -72,5 +72,5 @@ You will need to run the **backend server** and **frontend development server** 
     ```
 4.  Open your browser and navigate to the local URL provided by Vite (typically `http://localhost:5173`).
 
----
+----
 *Note: Due to the use of a simple `fs` based JSON store, restarting the backend server will not reset the data automatically. To reset, you must manually clear the cart and wishlist arrays in `users.json`.* 
